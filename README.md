@@ -30,7 +30,7 @@ developed step by step with clean Git history.
 ## Roadmap
 
 - [x] Project setup and GitHub repository
-- [ ] Frontend setup (Tailwind, Livewire, Alpine)
+- [x] Frontend setup (Tailwind, Livewire, Alpine)
 - [ ] Products and categories (migrations, models, relationships)
 - [ ] Product list and detail pages (Blade + Livewire)
 - [ ] Admin panel and validation
